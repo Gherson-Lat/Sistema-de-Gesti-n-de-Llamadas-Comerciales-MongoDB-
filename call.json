@@ -1,0 +1,147 @@
+db.llamadas.insertMany([
+  {
+    id_llamada: "L1",
+    duracion: 300,
+    estado_final: "exitosa",
+    empresa: "TechCall S.A",
+
+    agente: {
+      id_agente: "A1",
+      nombre: "Comercial 1",
+      telefono: 111111111,
+      empresa: "TechCall S.A"
+    },
+
+    producto: {
+      id_sku: "P1",
+      nombre: "Software CRM",
+      precio: 500,
+      fabricante: "HubSpot"
+    },
+
+    stakeholder: {
+      id_interesado: "S1",
+      tipo: "Cliente",
+      nombre: "Pedro",
+      telefono: 3101111111,
+      empresa: "Empresa Cliente A"
+    }
+  },
+
+  {
+    id_llamada: "L2",
+    duracion: 220,
+    estado_final: "exitosa",
+    empresa: "TechCall S.A",
+
+    agente: {
+      id_agente: "A2",
+      nombre: "Comercial 2",
+      telefono: 222222222,
+      empresa: "TechCall S.A"
+    },
+
+    producto: {
+      id_sku: "P2",
+      nombre: "Cloud Storage",
+      precio: 800,
+      fabricante: "Microsoft"
+    },
+
+    stakeholder: {
+      id_interesado: "S2",
+      tipo: "Cliente",
+      nombre: "Juan",
+      telefono: 3102222222,
+      empresa: "Empresa Cliente B"
+    }
+  },
+
+  {
+    id_llamada: "L3",
+    duracion: 180,
+    estado_final: "rechazada",
+    empresa: "TechCall S.A",
+
+    agente: {
+      id_agente: "A3",
+      nombre: "Comercial 3",
+      telefono: 333333333,
+      empresa: "TechCall S.A"
+    },
+
+    producto: {
+      id_sku: "P3",
+      nombre: "Hosting Web",
+      precio: 200,
+      fabricante: "GoDaddy"
+    },
+
+    stakeholder: {
+      id_interesado: "S3",
+      tipo: "Cliente",
+      nombre: "pepo",
+      telefono: 3103333333,
+      empresa: "Empresa Cliente X"
+    }
+  },
+
+  {
+    id_llamada: "L4",
+    duracion: 260,
+    estado_final: "exitosa",
+    empresa: "TechCall S.A",
+
+    agente: {
+      id_agente: "A1",  // mismo comercial, mismo producto
+      nombre: "Comercial 1",
+      telefono: 111111111,
+      empresa: "TechCall S.A"
+    },
+
+    producto: {
+      id_sku: "P1",
+      nombre: "Software CRM",
+      precio: 500,
+      fabricante: "HubSpot"
+    },
+
+    stakeholder: {
+      id_interesado: "S4",
+      tipo: "Cliente",
+      nombre: "Laura",
+      telefono: 3104444444,
+      empresa: "Empresa Cliente C"
+    }
+  },
+
+  {
+    id_llamada: "L5",
+    duracion: 150,
+    estado_final: "sin_respuesta",
+    empresa: "TechCall S.A",
+
+    agente: {
+      id_agente: "A2",  // mismo comercial, mismo producto
+      nombre: "Comercial 2",
+      telefono: 222222222,
+      empresa: "TechCall S.A"
+    },
+
+    producto: {
+      id_sku: "P2",
+      nombre: "Cloud Storage",
+      precio: 800,
+      fabricante: "Microsoft"
+    },
+
+    stakeholder: {
+      id_interesado: "S5",
+      tipo: "Cliente",
+      nombre: "Andrés",
+      telefono: 3105555555,
+      empresa: "Empresa Cliente D"
+    }
+  }
+])
+
